@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Дикий Юг — Меню</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+   body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    background-image: url('https://static.tildacdn.com/tild6539-3262-4335-b732-323139323330/001JEMA_GER_1441-03.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 20px 16px 50px 16px;
+    color: #f5ede0;
+}
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2.4rem;
+            text-align: center;
+            margin-bottom: 4px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #e3b87c;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+        .sub {
+            text-align: center;
+            color: #b89a70;
+            margin-bottom: 32px;
+            border-bottom: 1px solid #2f2419;
+            padding-bottom: 20px;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+        .category {
+            margin-bottom: 40px;
+            background: rgba(20, 18, 16, 0.6);
+            border-radius: 24px;
+            padding: 16px 20px;
+            backdrop-filter: blur(2px);
+        }
+        .category h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            border-left: 5px solid #d49c44;
+            padding-left: 14px;
+            margin-bottom: 20px;
+            color: #ecc897;
+        }
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 12px 0;
+            border-bottom: 1px dashed #3e2e1f;
+        }
+        .item:last-child {
+            border-bottom: none;
+        }
+        .item-info {
+            flex: 1;
+        }
+        .item-name {
+            font-weight: 600;
+            font-size: 1.05rem;
+            letter-spacing: 0.3px;
+        }
+        .item-desc {
+            font-size: 0.75rem;
+            color: #bc9f7a;
+            margin-top: 4px;
+            line-height: 1.3;
+        }
+        .item-price {
+            font-weight: 700;
+            color: #e3b87c;
+            font-size: 1.1rem;
+            white-space: nowrap;
+            margin-left: 16px;
+        }
+        .item-volume {
+            font-size: 0.7rem;
+            color: #9b7b58;
+            margin-left: 8px;
+            white-space: nowrap;
+        }
+        .badge {
+            background: #2c241a;
+            display: inline-block;
+            font-size: 0.65rem;
+            padding: 2px 8px;
+            border-radius: 20px;
+            color: #d4a373;
+            margin-top: 6px;
+        }
+        .footer-note {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.7rem;
+            color: #8b7358;
+            border-top: 1px solid #2f2419;
+            padding-top: 24px;
+        }
+        hr {
+            border-color: #3e2e1f;
+            margin: 8px 0;
+        }
+        .micro-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px dotted #3a2c1e;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Дикий Юг</h1>
+    <!-- КАЛЬЯНЫ -->
+    <div class="category">
+        <h2>Кальяны</h2>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Классический кальян</div>
+                <div class="item-desc">Любой вкус до 17:00</div>
+            </div>
+            <div class="item-price">1 200 ₽</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Классический кальян</div>
+                <div class="item-desc">После 17:00</div>
+            </div>
+            <div class="item-price">1 500 ₽</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Кальян на фруктовой чаше</div>
+                <div class="item-desc">До 17:00</div>
+            </div>
+            <div class="item-price">1 500 ₽</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Кальян на фруктовой чаше</div>
+                <div class="item-desc">После 17:00</div>
+            </div>
+            <div class="item-price">1 850 ₽</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Дикая фруктовая чаша</div>
+                <div class="item-desc">Только предзаказ / комплимент при аренде</div>
+            </div>
+            <div class="item-price">2 500 ₽</div>
+        </div>
+    </div>
+
+    <!-- ДИКИЕ МИКСТЫ -->
+    <div class="category">
+        <h2>Дикие миксы</h2>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Отпускник</div>
+                <div class="item-desc">Нежное сочетание тропических фруктов: персик, манго, маракуйя, чизкейк/масло</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Уверенный южанин</div>
+                <div class="item-desc">Фруктовый сбор с добавлением крепкой линейки грейпфрута</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Смесь шамана</div>
+                <div class="item-desc">Травянистые вкусы, холодок, мята</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Гиннес оливка вишня</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Томагавк томатное гозе</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Сыр банан</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Сыр томат салями</div>
+            </div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Виски оливка</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ЧАЙ -->
+    <div class="category">
+        <h2>Дикий чай</h2>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Дикий сбор</div>
+                <div class="item-desc">Зелёный чай + травы</div>
+            </div>
+            <div class="item-price">350 ₽</div>
+            <div class="item-volume">0.5 л</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Ягодный запас</div>
+                <div class="item-desc">Красный чай, гибискус, сухие ягоды / пюре земляники</div>
+            </div>
+            <div class="item-price">600 ₽</div>
+            <div class="item-volume">0.5 л</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Дикий цитрус</div>
+                <div class="item-desc">Зелёный или чёрный чай + цитрусы (лайм, лимон, апельсин, грейпфрут)</div>
+            </div>
+            <div class="item-price">450 ₽</div>
+            <div class="item-volume">0.5 л</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Ассам</div>
+                <div class="item-desc">Чёрный чай</div>
+            </div>
+            <div class="item-price">350 ₽</div>
+            <div class="item-volume">0.5 л</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Зелёный чай</div>
+                <div class="item-desc">Классический зелёный</div>
+            </div>
+            <div class="item-price">350 ₽</div>
+            <div class="item-volume">0.5 л</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Красный чай</div>
+            </div>
+            <div class="item-price">350 ₽</div>
+            <div class="item-volume">0.5 л</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Авторский дикарь</div>
+                <div class="item-desc">Чёрный или зелёный чай + ягодное пюре + свежий цитрус + травы (на выбор гостя/бармена)</div>
+            </div>
+            <div class="item-price">600 ₽</div>
+            <div class="item-volume">0.5 л</div>
+        </div>
+    </div>
+
+    <!-- НАПИТКИ С ГАЗАЦИЕЙ + БАР -->
+    <div class="category">
+        <h2>Напитки и банка</h2>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Корона Экстра</div>
+            </div>
+            <div class="item-price">250 ₽</div>
+            <div class="item-volume">0.33</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Нефильтрованный пивной напиток</div>
+            </div>
+            <div class="item-price">400 ₽</div>
+            <div class="item-volume">0.3</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Фильтрованный пивной напиток</div>
+            </div>
+            <div class="item-price">400 ₽</div>
+            <div class="item-volume">0.3</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Прачка</div>
+            </div>
+            <div class="item-price">400 ₽</div>
+            <div class="item-volume">0.5</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Гинес</div>
+            </div>
+            <div class="item-volume">0.4</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Добрый кола</div>
+            </div>
+            <div class="item-price">150 ₽</div>
+            <div class="item-volume">0.33</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Добрый фанта</div>
+            </div>
+            <div class="item-price">150 ₽</div>
+            <div class="item-volume">0.33</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Тоник</div>
+            </div>
+            <div class="item-price">150 ₽</div>
+            <div class="item-volume">0.33</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Кола зеро</div>
+            </div>
+            <div class="item-price">150 ₽</div>
+            <div class="item-volume">0.33</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Вода минеральная (газ/негаз)</div>
+            </div>
+            <div class="item-price">50 ₽</div>
+            <div class="item-volume">0.5</div>
+        </div>
+    </div>
+
+    <!-- МОЛОЧНЫЕ КОКТЕЙЛИ -->
+    <div class="category">
+        <h2>Коктейли</h2>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Молочный коктейль</div>
+                <div class="item-desc">Мороженое + молоко + чокопай / oreo</div>
+            </div>
+            <div class="item-price">450 ₽</div>
+            <div class="item-volume">0.5</div>
+        </div>
+        <div class="item">
+            <div class="item-info">
+                <div class="item-name">Дикий молочник</div>
+                <div class="item-desc">Протеиновый молочный коктейль</div>
+            </div>
+            <div class="item-price">450 ₽</div>
+            <div class="item-volume">0.5</div>
+        </div>
+    </div>
+
+    <div class="footer-note">
+        По вопросам предзаказа фруктовой чаши или аренды — уточняйте у администратора
+        Крепость и сочетания миксов можно менять под ваш вкус
+        Дикий Юг — атмосфера у дыма
+    </div>
+</div>
+</body>
+</html>
